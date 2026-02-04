@@ -1,0 +1,66 @@
+# Base de datos SQLite
+www/database/*.db
+www/database/*.db-journal
+www/database/*.db-wal
+www/database/*.db-shm
+
+# Archivos de configuración local
+*.local.php
+config.local.php
+
+# Logs
+*.log
+debug.log
+error.log
+www/logs/*.log
+
+# Cache
+www/cache/*
+!www/cache/.gitkeep
+
+# Archivos temporales
+*.tmp
+*.temp
+~*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDEs
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# PHP Desktop
+phpdesktop-chrome.exe
+php/
+webcache/
+*.dll
+*.exe
+!phpdesktop-chrome.exe
+
+# Composer
+vendor/
+composer.lock
+
+# Node modules (si se usa)
+node_modules/
+package-lock.json
+
+# Backups
+*.bak
+*.backup
+backup/
+backups/
+
+# Archivos de Windows
+*.lnk
+*.ini
+
+# Archivos de desarrollo
+test.php
+prueba.php
+debug.php

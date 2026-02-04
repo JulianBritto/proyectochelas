@@ -1,0 +1,46 @@
+{
+    "application": {
+        "name": "Sistema de Inventario",
+        "description": "Sistema de gestión de inventario y facturas",
+        "version": "1.0.0"
+    },
+    "debugging": {
+        "show_console": false,
+        "subprocess_show_console": false,
+        "log_level": "INFO"
+    },
+    "main_window": {
+        "title": "Sistema de Inventario",
+        "icon": "",
+        "default_size": [1200, 800],
+        "minimum_size": [800, 600],
+        "maximum_size": [0, 0],
+        "disable_maximize_button": false,
+        "center_on_screen": true,
+        "start_maximized": false,
+        "start_fullscreen": false
+    },
+    "web_server": {
+        "listen_on": ["127.0.0.1", 8080],
+        "www_directory": "www",
+        "index_files": ["index.php", "index.html"],
+        "cgi_interpreter": "php/php-cgi.exe",
+        "cgi_extensions": ["php"],
+        "cgi_temp_dir": ""
+    },
+    "chrome": {
+        "log_file": "debug.log",
+        "log_severity": "info",
+        "cache_path": "webcache/",
+        "external_navigation": "allow_only_these_domains",
+        "allowed_domains": [],
+        "context_menu": {
+            "enable_menu": false,
+            "navigation": false,
+            "print": true,
+            "view_source": false,
+            "open_in_external_browser": false,
+            "devtools": false
+        }
+    }
+}
